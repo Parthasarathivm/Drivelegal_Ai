@@ -5,8 +5,6 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue)](https://www.typescriptlang.org/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Latest-blue)](https://www.postgresql.org/)
 
-> **IIT Madras CoERS National Road Safety Hackathon 2026**
-
 DriveLegal AI is a production-grade AI-powered web application that helps users understand Indian traffic laws, calculate fines, and receive real-time road safety guidance through an intelligent chatbot and voice assistant.
 
 ## 🌟 Features
